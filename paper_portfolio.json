@@ -1,15 +1,27 @@
 {
   "capital": 10000,
-  "cash": 9917.204179058528,
+  "cash": 9176.67293363805,
   "positions": {
     "QQQS.L": {
       "name": "Short Nasdaq",
       "symbol": "QQQS",
       "entry_price": 1.9110000133514404,
       "quantity": 387.0990994900762,
-      "trailing_stop": 2.351142772606441,
-      "atr": 0.14671425308500016,
+      "trailing_stop": 2.32132135118757,
+      "atr": 0.1526071173804147,
       "entry_date": "2026-12-01T10:35:25.185265",
+      "signal": "BUY",
+      "score": -2,
+      "is_short": true
+    },
+    "DXSN.DE": {
+      "name": "Short DAX",
+      "symbol": "DXSN",
+      "entry_price": 9.09000015258789,
+      "quantity": 81.22291354645235,
+      "trailing_stop": 9.42557178224836,
+      "atr": 0.11185720988682338,
+      "entry_date": "2026-12-02T17:20:23.978268",
       "signal": "BUY",
       "score": -2,
       "is_short": true
@@ -2567,12 +2579,25 @@
       "vix": 21.170000076293945,
       "sentiment_world": 0.02,
       "sentiment_eu": -0.115
+    },
+    {
+      "date": "2026-12-02",
+      "portfolio_value": 10636.35,
+      "cash": 9176.67,
+      "positions_value": 1459.68,
+      "num_positions": 2,
+      "peak_value": 10836.76,
+      "drawdown_pct": 1.85,
+      "trades_today": 1,
+      "vix": 18.75,
+      "sentiment_world": 0.208,
+      "sentiment_eu": -0.245
     }
   ],
   "peak_value": 10836.759561176264,
-  "total_fees_paid": 125.53414963914435,
+  "total_fees_paid": 127.749098528737,
   "created_at": "2026-04-12T00:39:02.101705",
-  "last_run": "2026-12-01T10:35:29.832242",
+  "last_run": "2026-12-02T17:20:28.826919",
   "portfolio_value": 9977.11,
   "drawdown_pct": 2.58
 }
