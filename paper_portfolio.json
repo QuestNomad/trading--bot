@@ -8,7 +8,7 @@
       "entry_price": 1.9110000133514404,
       "quantity": 387.0990994900762,
       "trailing_stop": 2.2409642168453763,
-      "atr": 0.15095854657036917,
+      "atr": 0.1478214008467538,
       "entry_date": "2026-12-01T10:35:25.185265",
       "signal": "BUY",
       "score": -2,
@@ -20,7 +20,7 @@
       "entry_price": 9.09000015258789,
       "quantity": 81.22291354645235,
       "trailing_stop": 9.412285464150566,
-      "atr": 0.10942861012050084,
+      "atr": 0.1114286014011928,
       "entry_date": "2026-12-02T17:20:23.978268",
       "signal": "BUY",
       "score": -2,
@@ -2618,12 +2618,25 @@
       "vix": 20.43000030517578,
       "sentiment_world": 0.05,
       "sentiment_eu": -0.069
+    },
+    {
+      "date": "2026-12-05",
+      "portfolio_value": 10611.53,
+      "cash": 9176.67,
+      "positions_value": 1434.86,
+      "num_positions": 2,
+      "peak_value": 10836.76,
+      "drawdown_pct": 2.08,
+      "trades_today": 0,
+      "vix": 21.670000076293945,
+      "sentiment_world": 0.286,
+      "sentiment_eu": -0.211
     }
   ],
   "peak_value": 10836.759561176264,
   "total_fees_paid": 127.749098528737,
   "created_at": "2026-04-12T00:39:02.101705",
-  "last_run": "2026-12-04T10:59:03.387118",
+  "last_run": "2026-12-05T03:30:23.358952",
   "portfolio_value": 9977.11,
   "drawdown_pct": 2.58
 }
