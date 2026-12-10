@@ -8,7 +8,7 @@
       "entry_price": 1.9110000133514404,
       "quantity": 387.0990994900762,
       "trailing_stop": 2.2409642168453763,
-      "atr": 0.15207139083317348,
+      "atr": 0.13142853123801096,
       "entry_date": "2026-12-01T10:35:25.185265",
       "signal": "BUY",
       "score": -2,
@@ -19,8 +19,8 @@
       "symbol": "DXSN",
       "entry_price": 9.09000015258789,
       "quantity": 81.22291354645235,
-      "trailing_stop": 9.390285560062953,
-      "atr": 0.10164288112095424,
+      "trailing_stop": 9.320785658700126,
+      "atr": 0.07892867497035436,
       "entry_date": "2026-12-02T17:20:23.978268",
       "signal": "BUY",
       "score": -2,
@@ -2657,12 +2657,25 @@
       "vix": 21.829999923706055,
       "sentiment_world": 0.047,
       "sentiment_eu": -0.131
+    },
+    {
+      "date": "2026-12-10",
+      "portfolio_value": 10696.83,
+      "cash": 9176.67,
+      "positions_value": 1520.16,
+      "num_positions": 2,
+      "peak_value": 10836.76,
+      "drawdown_pct": 1.29,
+      "trades_today": 0,
+      "vix": 21.540000915527344,
+      "sentiment_world": -0.202,
+      "sentiment_eu": -0.051
     }
   ],
   "peak_value": 10836.759561176264,
   "total_fees_paid": 127.749098528737,
   "created_at": "2026-04-12T00:39:02.101705",
-  "last_run": "2026-12-09T06:33:44.747884",
+  "last_run": "2026-12-10T10:16:09.412288",
   "portfolio_value": 9977.11,
   "drawdown_pct": 2.58
 }
