@@ -1,6 +1,6 @@
 {
   "capital": 10000,
-  "cash": 9176.67293363805,
+  "cash": 9933.262051221182,
   "positions": {
     "QQQS.L": {
       "name": "Short Nasdaq",
@@ -8,20 +8,8 @@
       "entry_price": 1.9110000133514404,
       "quantity": 387.0990994900762,
       "trailing_stop": 2.2409642168453763,
-      "atr": 0.13142853123801096,
+      "atr": 0.11228569916316442,
       "entry_date": "2026-12-01T10:35:25.185265",
-      "signal": "BUY",
-      "score": -2,
-      "is_short": true
-    },
-    "DXSN.DE": {
-      "name": "Short DAX",
-      "symbol": "DXSN",
-      "entry_price": 9.09000015258789,
-      "quantity": 81.22291354645235,
-      "trailing_stop": 9.320785658700126,
-      "atr": 0.07892867497035436,
-      "entry_date": "2026-12-02T17:20:23.978268",
       "signal": "BUY",
       "score": -2,
       "is_short": true
@@ -404,6 +392,20 @@
       "pnl": -10.8,
       "pnl_pct": -1.48,
       "fee_paid": 2.17,
+      "reason": "Trailing-Stop"
+    },
+    {
+      "asset": "Short DAX",
+      "asset_id": "DXSN.DE",
+      "signal": "BUY",
+      "entry_price": 9.09000015258789,
+      "exit_price": 9.343000411987305,
+      "quantity": 81.22291354645235,
+      "entry_date": "2026-12-02T17:20:23.978268",
+      "exit_date": "2026-12-11T11:29:00.825984",
+      "pnl": 18.27,
+      "pnl_pct": 2.47,
+      "fee_paid": 2.28,
       "reason": "Trailing-Stop"
     }
   ],
@@ -2670,12 +2672,25 @@
       "vix": 21.540000915527344,
       "sentiment_world": -0.202,
       "sentiment_eu": -0.051
+    },
+    {
+      "date": "2026-12-11",
+      "portfolio_value": 10757.78,
+      "cash": 9933.26,
+      "positions_value": 824.52,
+      "num_positions": 1,
+      "peak_value": 10836.76,
+      "drawdown_pct": 0.73,
+      "trades_today": 1,
+      "vix": 25.719999313354492,
+      "sentiment_world": -0.015,
+      "sentiment_eu": -0.115
     }
   ],
   "peak_value": 10836.759561176264,
-  "total_fees_paid": 127.749098528737,
+  "total_fees_paid": 130.02569567291894,
   "created_at": "2026-04-12T00:39:02.101705",
-  "last_run": "2026-12-10T10:16:09.412288",
+  "last_run": "2026-12-11T11:29:18.064327",
   "portfolio_value": 9977.11,
   "drawdown_pct": 2.58
 }
