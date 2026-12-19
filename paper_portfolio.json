@@ -7,8 +7,8 @@
       "symbol": "QQQS",
       "entry_price": 1.9110000133514404,
       "quantity": 387.0990994900762,
-      "trailing_stop": 2.2409642168453763,
-      "atr": 0.07046430451529366,
+      "trailing_stop": 2.1110358238220215,
+      "atr": 0.08867859840393066,
       "entry_date": "2026-12-01T10:35:25.185265",
       "signal": "BUY",
       "score": -2,
@@ -2750,12 +2750,25 @@
       "vix": 20.3799991607666,
       "sentiment_world": 0.217,
       "sentiment_eu": -0.153
+    },
+    {
+      "date": "2026-12-19",
+      "portfolio_value": 10647.46,
+      "cash": 9933.26,
+      "positions_value": 714.2,
+      "num_positions": 1,
+      "peak_value": 10836.76,
+      "drawdown_pct": 1.75,
+      "trades_today": 0,
+      "vix": 17.389999389648438,
+      "sentiment_world": 0.172,
+      "sentiment_eu": -0.255
     }
   ],
   "peak_value": 10836.759561176264,
   "total_fees_paid": 130.02569567291894,
   "created_at": "2026-04-12T00:39:02.101705",
-  "last_run": "2026-12-18T01:19:45.582480",
+  "last_run": "2026-12-19T01:07:27.555631",
   "portfolio_value": 9977.11,
   "drawdown_pct": 2.58
 }
