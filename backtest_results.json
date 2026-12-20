@@ -1,5 +1,5 @@
 {
-  "datum": "14.12.2026",
+  "datum": "20.12.2026",
   "periode": "2y",
   "assets_count": 38,
   "beste_strategie": "Original",
@@ -13,13 +13,13 @@
         "sl": 2,
         "tp": 4
       },
-      "bot_return": 1.1,
-      "hold_return": 0.0,
-      "trades": 550,
-      "winrate": 37.8,
-      "gewonnen": 208,
+      "bot_return": 1.0,
+      "hold_return": 0.2,
+      "trades": 551,
+      "winrate": 37.9,
+      "gewonnen": 209,
       "verloren": 342,
-      "diff": 1.1
+      "diff": 0.8
     },
     {
       "name": "Aggressiv",
@@ -30,13 +30,13 @@
         "sl": 3,
         "tp": 8
       },
-      "bot_return": 0.7,
-      "hold_return": 0.0,
-      "trades": 305,
-      "winrate": 30.8,
-      "gewonnen": 94,
-      "verloren": 211,
-      "diff": 0.7
+      "bot_return": 0.3,
+      "hold_return": 0.2,
+      "trades": 293,
+      "winrate": 29.7,
+      "gewonnen": 87,
+      "verloren": 206,
+      "diff": 0.1
     },
     {
       "name": "Locker",
@@ -47,13 +47,13 @@
         "sl": 3,
         "tp": 6
       },
-      "bot_return": 1.0,
-      "hold_return": 0.0,
-      "trades": 439,
-      "winrate": 35.8,
-      "gewonnen": 157,
-      "verloren": 282,
-      "diff": 1.0
+      "bot_return": 0.9,
+      "hold_return": 0.2,
+      "trades": 433,
+      "winrate": 35.1,
+      "gewonnen": 152,
+      "verloren": 281,
+      "diff": 0.7
     },
     {
       "name": "Konservativ",
@@ -64,13 +64,13 @@
         "sl": 2,
         "tp": 5
       },
-      "bot_return": 0.4,
-      "hold_return": 0.0,
-      "trades": 262,
-      "winrate": 34.4,
+      "bot_return": 0.3,
+      "hold_return": 0.2,
+      "trades": 264,
+      "winrate": 34.1,
       "gewonnen": 90,
-      "verloren": 172,
-      "diff": 0.4
+      "verloren": 174,
+      "diff": 0.1
     }
   ]
 }
