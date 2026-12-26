@@ -7,8 +7,8 @@
       "symbol": "QQQS",
       "entry_price": 1.9110000133514404,
       "quantity": 387.0990994900762,
-      "trailing_stop": 2.028787246772221,
-      "atr": 0.09309573684419904,
+      "trailing_stop": 1.9698586463928223,
+      "atr": 0.09245288372039795,
       "entry_date": "2026-12-01T10:35:25.185265",
       "signal": "BUY",
       "score": -2,
@@ -19,8 +19,8 @@
       "symbol": "XSPS",
       "entry_price": 461.8999938964844,
       "quantity": 1.596978183450067,
-      "trailing_stop": 528.2403586251395,
-      "atr": 22.321788242885045,
+      "trailing_stop": 523.4814322335379,
+      "atr": 22.577144077845983,
       "entry_date": "2026-12-24T02:20:49.432165",
       "signal": "BUY",
       "score": -2,
@@ -2827,12 +2827,25 @@
       "vix": 14.819999694824219,
       "sentiment_world": -0.209,
       "sentiment_eu": -0.22
+    },
+    {
+      "date": "2026-12-26",
+      "portfolio_value": 10576.39,
+      "cash": 9193.4,
+      "positions_value": 1382.99,
+      "num_positions": 2,
+      "peak_value": 10836.76,
+      "drawdown_pct": 2.4,
+      "trades_today": 0,
+      "vix": 14.819999694824219,
+      "sentiment_world": -0.231,
+      "sentiment_eu": -0.289
     }
   ],
   "peak_value": 10836.759561176264,
   "total_fees_paid": 132.23862831248417,
   "created_at": "2026-04-12T00:39:02.101705",
-  "last_run": "2026-12-25T02:20:22.567899",
+  "last_run": "2026-12-26T02:09:34.581496",
   "portfolio_value": 9977.11,
   "drawdown_pct": 2.58
 }
