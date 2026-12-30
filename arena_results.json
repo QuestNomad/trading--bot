@@ -1228,6 +1228,13 @@
           "cash": 0.0,
           "positionen_anzahl": 10,
           "trades_gesamt": 321
+        },
+        {
+          "datum": "2026-12-28",
+          "wert": 78352.18,
+          "cash": 0.0,
+          "positionen_anzahl": 10,
+          "trades_gesamt": 321
         }
       ],
       "meta": {}
@@ -2449,6 +2456,13 @@
           "cash": 0.0,
           "positionen_anzahl": 1,
           "trades_gesamt": 5
+        },
+        {
+          "datum": "2026-12-28",
+          "wert": 99511.78,
+          "cash": 0.0,
+          "positionen_anzahl": 1,
+          "trades_gesamt": 5
         }
       ],
       "meta": {}
@@ -3657,6 +3671,13 @@
         },
         {
           "datum": "2026-12-24",
+          "wert": 100000,
+          "cash": 100000,
+          "positionen_anzahl": 0,
+          "trades_gesamt": 0
+        },
+        {
+          "datum": "2026-12-28",
           "wert": 100000,
           "cash": 100000,
           "positionen_anzahl": 0,
@@ -5296,6 +5317,13 @@
           "cash": 11739.6,
           "positionen_anzahl": 51,
           "trades_gesamt": 1289
+        },
+        {
+          "datum": "2026-12-28",
+          "wert": 95207.81,
+          "cash": 11739.6,
+          "positionen_anzahl": 51,
+          "trades_gesamt": 1289
         }
       ],
       "meta": {
@@ -6847,6 +6875,13 @@
           "cash": 0.0,
           "positionen_anzahl": 66,
           "trades_gesamt": 2434
+        },
+        {
+          "datum": "2026-12-28",
+          "wert": 101219.55,
+          "cash": 0.0,
+          "positionen_anzahl": 66,
+          "trades_gesamt": 2434
         }
       ],
       "meta": {}
@@ -8077,6 +8112,13 @@
           "cash": 0.0,
           "positionen_anzahl": 10,
           "trades_gesamt": 277
+        },
+        {
+          "datum": "2026-12-28",
+          "wert": 88198.3,
+          "cash": 0.0,
+          "positionen_anzahl": 10,
+          "trades_gesamt": 277
         }
       ],
       "modus": "momentum",
@@ -9293,6 +9335,13 @@
           "cash": 103919.37,
           "positionen_anzahl": 0,
           "trades_gesamt": 6
+        },
+        {
+          "datum": "2026-12-28",
+          "wert": 103919.37,
+          "cash": 62351.62,
+          "positionen_anzahl": 2,
+          "trades_gesamt": 8
         },
         {
           "datum": "2026-12-28",
