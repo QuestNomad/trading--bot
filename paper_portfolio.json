@@ -7,8 +7,8 @@
       "symbol": "QQQS",
       "entry_price": 1.9110000133514404,
       "quantity": 387.0990994900762,
-      "trailing_stop": 1.9586429255349296,
-      "atr": 0.08871431010110038,
+      "trailing_stop": 1.9516072528702872,
+      "atr": 0.08103574173791069,
       "entry_date": "2026-12-01T10:35:25.185265",
       "signal": "BUY",
       "score": -2,
@@ -20,7 +20,7 @@
       "entry_price": 461.8999938964844,
       "quantity": 1.596978183450067,
       "trailing_stop": 475.2178649902344,
-      "atr": 6.489288330078125,
+      "atr": 6.353574480329241,
       "entry_date": "2026-12-24T02:20:49.432165",
       "signal": "BUY",
       "score": -2,
@@ -2853,12 +2853,25 @@
       "vix": 15.430000305175781,
       "sentiment_world": -0.232,
       "sentiment_eu": -0.397
+    },
+    {
+      "date": "2026-12-30",
+      "portfolio_value": 10585.22,
+      "cash": 9193.4,
+      "positions_value": 1391.82,
+      "num_positions": 2,
+      "peak_value": 10836.76,
+      "drawdown_pct": 2.32,
+      "trades_today": 0,
+      "vix": 15.550000190734863,
+      "sentiment_world": -0.22,
+      "sentiment_eu": -0.24
     }
   ],
   "peak_value": 10836.759561176264,
   "total_fees_paid": 132.23862831248417,
   "created_at": "2026-04-12T00:39:02.101705",
-  "last_run": "2026-12-29T04:10:32.319225",
+  "last_run": "2026-12-30T02:33:46.719211",
   "portfolio_value": 9977.11,
   "drawdown_pct": 2.58
 }
