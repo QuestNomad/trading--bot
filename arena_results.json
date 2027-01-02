@@ -1,6 +1,6 @@
 {
   "start_datum": "2026-05-01",
-  "letztes_update": "2026-12-30",
+  "letztes_update": "2026-12-31",
   "bots": {
     "Momentum": {
       "kapital": 78803.6766395639,
@@ -1234,6 +1234,13 @@
         },
         {
           "datum": "2026-12-30",
+          "wert": 78803.68,
+          "cash": 78803.68,
+          "positionen_anzahl": 0,
+          "trades_gesamt": 331
+        },
+        {
+          "datum": "2026-12-31",
           "wert": 78803.68,
           "cash": 78803.68,
           "positionen_anzahl": 0,
@@ -2478,6 +2485,13 @@
           "cash": 98303.21,
           "positionen_anzahl": 0,
           "trades_gesamt": 6
+        },
+        {
+          "datum": "2026-12-31",
+          "wert": 98303.21,
+          "cash": 98303.21,
+          "positionen_anzahl": 0,
+          "trades_gesamt": 6
         }
       ],
       "meta": {}
@@ -3718,21 +3732,20 @@
           "cash": 100000,
           "positionen_anzahl": 0,
           "trades_gesamt": 0
+        },
+        {
+          "datum": "2026-12-31",
+          "wert": 100000,
+          "cash": 100000,
+          "positionen_anzahl": 0,
+          "trades_gesamt": 0
         }
       ],
       "meta": {}
     },
     "Athena": {
-      "kapital": 19481.29708085393,
+      "kapital": 22186.952737090574,
       "positionen": {
-        "XLC": {
-          "kauf_kurs": 104.45,
-          "stueck": 28,
-          "sl": 100.0,
-          "high": 118.02999877929688,
-          "datum": "2026-11-24",
-          "score": 8
-        },
         "META": {
           "kauf_kurs": 628.96,
           "stueck": 3,
@@ -3805,35 +3818,11 @@
           "datum": "2026-12-16",
           "score": 9
         },
-        "ARKK": {
-          "kauf_kurs": 71.04,
-          "stueck": 33,
-          "sl": 66.83,
-          "high": 77.5,
-          "datum": "2026-12-16",
-          "score": 8
-        },
-        "AMD": {
-          "kauf_kurs": 454.45,
-          "stueck": 5,
-          "sl": 392.82,
-          "high": 512.8400268554688,
-          "datum": "2026-12-16",
-          "score": 10
-        },
         "ASML": {
           "kauf_kurs": 1329.46,
           "stueck": 1,
           "sl": 1236.5,
           "high": 1434.4300537109375,
-          "datum": "2026-12-16",
-          "score": 10
-        },
-        "NU": {
-          "kauf_kurs": 12.32,
-          "stueck": 170,
-          "sl": 11.41,
-          "high": 13.40999984741211,
           "datum": "2026-12-16",
           "score": 10
         },
@@ -3885,14 +3874,6 @@
           "datum": "2026-12-18",
           "score": 12
         },
-        "GOOGL": {
-          "kauf_kurs": 282.49,
-          "stueck": 5,
-          "sl": 268.08,
-          "high": 292.9100036621094,
-          "datum": "2026-12-18",
-          "score": 10
-        },
         "AVGO": {
           "kauf_kurs": 391.05,
           "stueck": 4,
@@ -3906,14 +3887,6 @@
           "stueck": 4,
           "sl": 323.74,
           "high": 358.0400085449219,
-          "datum": "2026-12-18",
-          "score": 10
-        },
-        "SOFI": {
-          "kauf_kurs": 13.13,
-          "stueck": 111,
-          "sl": 12.09,
-          "high": 13.359999656677246,
           "datum": "2026-12-18",
           "score": 10
         },
@@ -3945,7 +3918,7 @@
           "kauf_kurs": 30.89,
           "stueck": 39,
           "sl": 30.18,
-          "high": 31.770000457763672,
+          "high": 31.780000686645508,
           "datum": "2026-12-21",
           "score": 10
         },
@@ -3997,19 +3970,11 @@
           "datum": "2026-12-22",
           "score": 10
         },
-        "XLU": {
-          "kauf_kurs": 43.09,
-          "stueck": 21,
-          "sl": 42.0,
-          "high": 43.689998626708984,
-          "datum": "2026-12-22",
-          "score": 10
-        },
         "XOM": {
           "kauf_kurs": 158.67,
           "stueck": 5,
           "sl": 151.67,
-          "high": 162.83999633789062,
+          "high": 163.72999572753906,
           "datum": "2026-12-22",
           "score": 12
         },
@@ -4027,22 +3992,6 @@
           "sl": 486.31,
           "high": 504.5299987792969,
           "datum": "2026-12-23",
-          "score": 10
-        },
-        "LQD": {
-          "kauf_kurs": 103.03,
-          "stueck": 7,
-          "sl": 102.52,
-          "high": 103.04000091552734,
-          "datum": "2026-12-23",
-          "score": 8
-        },
-        "IWM": {
-          "kauf_kurs": 268.07,
-          "stueck": 2,
-          "sl": 260.03,
-          "high": 268.07,
-          "datum": "2026-12-24",
           "score": 10
         },
         "VGK": {
@@ -4109,19 +4058,11 @@
           "datum": "2026-12-30",
           "score": 14
         },
-        "HYG": {
-          "kauf_kurs": 76.08,
-          "stueck": 14,
-          "sl": 75.72,
-          "high": 76.08,
-          "datum": "2026-12-30",
-          "score": 9
-        },
         "IBIT": {
           "kauf_kurs": 27.3,
           "stueck": 39,
           "sl": 25.22,
-          "high": 27.3,
+          "high": 27.860000610351562,
           "datum": "2026-12-30",
           "score": 10
         },
@@ -4129,12 +4070,92 @@
           "kauf_kurs": 12.73,
           "stueck": 80,
           "sl": 11.77,
-          "high": 12.73,
+          "high": 12.989999771118164,
           "datum": "2026-12-30",
           "score": 10
+        },
+        "QQQ": {
+          "kauf_kurs": 662.52,
+          "stueck": 2,
+          "sl": 638.24,
+          "high": 662.52,
+          "datum": "2026-12-31",
+          "score": 8
+        },
+        "XLK": {
+          "kauf_kurs": 162.99,
+          "stueck": 10,
+          "sl": 155.71,
+          "high": 162.99,
+          "datum": "2026-12-31",
+          "score": 8
+        },
+        "XLU": {
+          "kauf_kurs": 42.62,
+          "stueck": 38,
+          "sl": 41.58,
+          "high": 42.62,
+          "datum": "2026-12-31",
+          "score": 9
+        },
+        "XLC": {
+          "kauf_kurs": 113.92,
+          "stueck": 13,
+          "sl": 109.87,
+          "high": 113.92,
+          "datum": "2026-12-31",
+          "score": 12
+        },
+        "ARKK": {
+          "kauf_kurs": 74.07,
+          "stueck": 19,
+          "sl": 70.77,
+          "high": 74.07,
+          "datum": "2026-12-31",
+          "score": 8
+        },
+        "USO": {
+          "kauf_kurs": 136.25,
+          "stueck": 10,
+          "sl": 126.87,
+          "high": 136.25,
+          "datum": "2026-12-31",
+          "score": 12
+        },
+        "MSTR": {
+          "kauf_kurs": 64.1,
+          "stueck": 20,
+          "sl": 57.53,
+          "high": 64.1,
+          "datum": "2026-12-31",
+          "score": 10
+        },
+        "AMD": {
+          "kauf_kurs": 466.37,
+          "stueck": 2,
+          "sl": 422.35,
+          "high": 466.37,
+          "datum": "2026-12-31",
+          "score": 10
+        },
+        "SMCI": {
+          "kauf_kurs": 25.65,
+          "stueck": 47,
+          "sl": 23.33,
+          "high": 25.65,
+          "datum": "2026-12-31",
+          "score": 8
+        },
+        "NU": {
+          "kauf_kurs": 12.73,
+          "stueck": 91,
+          "sl": 12.2,
+          "high": 12.73,
+          "datum": "2026-12-31",
+          "score": 8
         }
       },
-      "trades": 1303,
+      "trades": 1323,
       "history": [
         {
           "datum": "2026-04-30",
@@ -5367,6 +5388,13 @@
           "cash": 19481.3,
           "positionen_anzahl": 51,
           "trades_gesamt": 1303
+        },
+        {
+          "datum": "2026-12-31",
+          "wert": 93931.37,
+          "cash": 22186.95,
+          "positionen_anzahl": 51,
+          "trades_gesamt": 1323
         }
       ],
       "meta": {
@@ -5375,8 +5403,8 @@
           "datum": "2026-12-23"
         },
         "QQQ": {
-          "score": 10,
-          "datum": "2026-12-02"
+          "score": 8,
+          "datum": "2026-12-31"
         },
         "IWM": {
           "score": 10,
@@ -5427,16 +5455,16 @@
           "datum": "2026-12-21"
         },
         "XLK": {
-          "score": 9,
-          "datum": "2026-10-15"
+          "score": 8,
+          "datum": "2026-12-31"
         },
         "XLI": {
           "score": 8,
           "datum": "2026-12-18"
         },
         "XLU": {
-          "score": 10,
-          "datum": "2026-12-22"
+          "score": 9,
+          "datum": "2026-12-31"
         },
         "XLP": {
           "score": 9,
@@ -5447,8 +5475,8 @@
           "datum": "2026-12-30"
         },
         "XLC": {
-          "score": 8,
-          "datum": "2026-11-24"
+          "score": 12,
+          "datum": "2026-12-31"
         },
         "VNQ": {
           "score": 14,
@@ -5460,7 +5488,7 @@
         },
         "USO": {
           "score": 12,
-          "datum": "2026-12-18"
+          "datum": "2026-12-31"
         },
         "DBA": {
           "score": 10,
@@ -5492,15 +5520,15 @@
         },
         "AMD": {
           "score": 10,
-          "datum": "2026-12-16"
+          "datum": "2026-12-31"
         },
         "AVGO": {
           "score": 9,
           "datum": "2026-12-18"
         },
         "SMCI": {
-          "score": 10,
-          "datum": "2026-12-03"
+          "score": 8,
+          "datum": "2026-12-31"
         },
         "TSM": {
           "score": 10,
@@ -5544,7 +5572,7 @@
         },
         "ARKK": {
           "score": 8,
-          "datum": "2026-12-16"
+          "datum": "2026-12-31"
         },
         "BND": {
           "score": 9,
@@ -5591,8 +5619,8 @@
           "datum": "2026-12-10"
         },
         "MSTR": {
-          "score": 9,
-          "datum": "2026-11-03"
+          "score": 10,
+          "datum": "2026-12-31"
         },
         "IBIT": {
           "score": 10,
@@ -5619,8 +5647,8 @@
           "datum": "2026-12-02"
         },
         "NU": {
-          "score": 10,
-          "datum": "2026-12-16"
+          "score": 8,
+          "datum": "2026-12-31"
         },
         "ASML": {
           "score": 10,
@@ -6939,6 +6967,13 @@
           "cash": 0.0,
           "positionen_anzahl": 66,
           "trades_gesamt": 2434
+        },
+        {
+          "datum": "2026-12-31",
+          "wert": 99601.85,
+          "cash": 0.0,
+          "positionen_anzahl": 66,
+          "trades_gesamt": 2434
         }
       ],
       "meta": {}
@@ -8190,6 +8225,13 @@
           "cash": 0.0,
           "positionen_anzahl": 10,
           "trades_gesamt": 277
+        },
+        {
+          "datum": "2026-12-31",
+          "wert": 87710.38,
+          "cash": 0.0,
+          "positionen_anzahl": 10,
+          "trades_gesamt": 277
         }
       ],
       "modus": "momentum",
@@ -9431,6 +9473,13 @@
         {
           "datum": "2026-12-30",
           "wert": 103567.88,
+          "cash": 62351.62,
+          "positionen_anzahl": 2,
+          "trades_gesamt": 8
+        },
+        {
+          "datum": "2026-12-31",
+          "wert": 103397.48,
           "cash": 62351.62,
           "positionen_anzahl": 2,
           "trades_gesamt": 8
